@@ -1,0 +1,33 @@
+{
+    "face_attributes": [
+        "Plane",
+        "Cylinder",
+        "Cone",
+        "SphereFaceAttribute",
+        "TorusFaceAttribute",
+        "FaceAreaAttribute",
+        "RationalNurbsFaceAttribute",
+        "FaceCentroidAttribute"
+    ],
+    "edge_attributes": [
+        "Convex edge",
+        "Concave edge",
+        "Smooth",
+        "EdgeLengthAttribute",
+        "CircularEdgeAttribute",
+        "ClosedEdgeAttribute",
+        "EllipticalEdgeAttribute",
+        "StraightEdgeAttribute",
+        "HyperbolicEdgeAttribute",
+        "ParabolicEdgeAttribute",
+        "BezierEdgeAttribute",
+        "NonRationalBSplineEdgeAttribute",
+        "RationalBSplineEdgeAttribute",
+        "OffsetEdgeAttribute"
+    ],
+    "UV-grid": {
+        "num_srf_u": 10,
+        "num_srf_v": 10,
+        "num_crv_u": 10
+    }
+} 

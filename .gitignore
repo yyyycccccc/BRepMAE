@@ -1,0 +1,57 @@
+﻿# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Native extensions
+*.so
+
+# Packaging / build
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+MANIFEST
+
+# Virtual environments
+.env
+.venv/
+venv/
+ENV/
+
+# Test / lint / type-check cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Logs
+*.log
+
+# Model checkpoints and experiment outputs
+*.pt
+*.pth
+*.ckpt
+checkpoint*.*
+runs/
+wandb/
+outputs/
+pretrain-*/
+finetune-*/
+
+# Dataset and preprocessing outputs
+data/
+dataset/
+datasets/
+aag_data/
+dgl_graphs/
+attr_stat.json
+
+# IDE
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
